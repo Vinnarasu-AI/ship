@@ -108,6 +108,7 @@ async def startup_event():
             current_location=Location(lat=origin.lat, lon=origin.lon, name=origin.name),
             transport_mode=random.choice(['ship', 'air']),
             status='IN_TRANSIT',
+            lifecycle_stage='IN_TRANSIT',
             eta=datetime.now()
         )
         engine.add_shipment(s)
